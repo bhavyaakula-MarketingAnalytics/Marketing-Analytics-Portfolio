@@ -1,0 +1,7 @@
+Segment,Customers,Median_Recency_days,Median_Frequency,Median_Monetary,Revenue,Pct_Customers,Pct_Revenue
+Champions,521,7.0,10.0,3580.1,4271856.1,12.1,51.7
+Loyal,918,22.5,4.0,1323.4,1994038.3,21.2,24.1
+Recent,258,9.0,2.0,360.8,127798.2,6.0,1.5
+Needs Attention,471,31.0,1.0,357.2,228807.8,10.9,2.8
+At Risk,559,89.0,4.0,1142.9,927149.1,12.9,11.2
+Hibernating,1593,176.0,1.0,310.6,719987.8,36.9,8.7

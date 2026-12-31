@@ -1,0 +1,4 @@
+Cluster_name,Customers,Repurchase_Rate,Avg_Future_Revenue,Total_Future_Revenue,Pct_Future_Revenue
+Core buyers,619,89.7,2574.9,1593869.0,63.4
+Mid-value regulars,1127,65.1,546.4,615787.9,24.5
+Lapsed low-spend,1605,38.1,190.2,305314.7,12.1

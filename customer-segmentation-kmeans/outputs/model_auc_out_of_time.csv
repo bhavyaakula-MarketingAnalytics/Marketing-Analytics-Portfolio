@@ -1,0 +1,10 @@
+Model,AUC_out_of_time,CI95_low,CI95_high
+Recency only (baseline),0.685,0.668,0.704
+"K-Means cluster (3 levels, ranked on training repurchase rate)",0.712,0.697,0.728
+"RFM segment (6 levels, ranked on training repurchase rate)",0.714,0.699,0.73
+Logistic regression (RFM + tenure),0.736,0.721,0.753
+Gradient boosting (RFM + tenure),0.728,0.713,0.746
+"K-Means cluster (3 levels, ranked on training repurchase rate) minus recency-only",0.027,0.013,0.041
+"RFM segment (6 levels, ranked on training repurchase rate) minus recency-only",0.029,0.017,0.042
+Logistic regression (RFM + tenure) minus recency-only,0.051,0.035,0.067
+Gradient boosting (RFM + tenure) minus recency-only,0.043,0.031,0.056

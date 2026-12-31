@@ -1,0 +1,4 @@
+Cluster_name,Customers,Median_Recency_days,Median_Frequency,Median_Monetary,Revenue,Pct_Customers,Pct_Revenue
+Core buyers,735,8.0,10.0,3541.9,5462108.8,17.0,66.1
+Mid-value regulars,1682,31.0,3.0,983.9,2153657.1,38.9,26.0
+Lapsed low-spend,1903,154.0,1.0,285.7,653871.4,44.1,7.9
