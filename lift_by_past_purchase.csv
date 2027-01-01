@@ -1,0 +1,13 @@
+group,email,metric,email_rate,no_email_rate,lift,low95,high95,n_email,n_control
+Both,Mens E-Mail,visit,0.31499,0.18055,0.13444,0.10905,0.15984,2181,2149
+Both,Mens E-Mail,spend,3.00513,1.18014,1.82499,0.49014,3.15984,2181,2149
+Both,Womens E-Mail,visit,0.25165,0.18055,0.0711,0.04648,0.09573,2118,2149
+Both,Womens E-Mail,spend,1.34203,1.18014,0.16188,-0.81336,1.13712,2118,2149
+Men's only,Mens E-Mail,visit,0.16897,0.09981,0.06916,0.05955,0.07876,9558,9638
+Men's only,Mens E-Mail,spend,1.37816,0.69543,0.68274,0.24716,1.11831,9558,9638
+Men's only,Womens E-Mail,visit,0.11089,0.09981,0.01108,0.00241,0.01975,9622,9638
+Men's only,Womens E-Mail,spend,0.97378,0.69543,0.27835,-0.12357,0.68028,9622,9638
+Women's only,Mens E-Mail,visit,0.16639,0.09581,0.07058,0.06106,0.0801,9568,9519
+Women's only,Mens E-Mail,spend,1.10629,0.49056,0.61573,0.26967,0.96179,9568,9519
+Women's only,Womens E-Mail,visit,0.16979,0.09581,0.07399,0.06444,0.08353,9647,9519
+Women's only,Womens E-Mail,spend,1.12221,0.49056,0.63165,0.29513,0.96817,9647,9519
